@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="oBZ-zd-jK1">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Profile-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController storyboardIdentifier="ProfilesViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="BYZ-38-t0r" customClass="ProfilesViewController" customModule="Tabbar_WebServices_Assingment" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="UDa-ld-z4E">
+                                <rect key="frame" x="5" y="64" width="383" height="700"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" automaticEstimatedItemSize="YES" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Sxh-MW-nhO">
+                                    <size key="itemSize" width="128" height="128"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                                <cells>
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="ProfilesCollectionViewCell" id="PvF-zw-pbJ">
+                                        <rect key="frame" x="0.0" y="0.0" width="128" height="128"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="V5Q-Ti-RAh">
+                                            <rect key="frame" x="0.0" y="0.0" width="128" height="128"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </collectionViewCellContentView>
+                                    </collectionViewCell>
+                                </cells>
+                            </collectionView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="UDa-ld-z4E" secondAttribute="trailing" constant="5" id="K8g-g0-hen"/>
+                            <constraint firstItem="UDa-ld-z4E" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="5" id="SqS-sM-VRu"/>
+                            <constraint firstItem="UDa-ld-z4E" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="5" id="a9d-OC-n3O"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="UDa-ld-z4E" secondAttribute="bottom" constant="5" id="r9t-Vg-y0G"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Profile" id="oyS-Lk-9lF">
+                        <imageReference key="image" image="person.crop.circle.dashed" catalog="system" symbolScale="large"/>
+                        <imageReference key="selectedImage" image="person.crop.circle.fill" catalog="system" symbolScale="large"/>
+                    </tabBarItem>
+                    <simulatedTabBarMetrics key="simulatedBottomBarMetrics"/>
+                    <connections>
+                        <outlet property="profileCollectionView" destination="UDa-ld-z4E" id="JLp-82-pSM"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1138" y="877"/>
+        </scene>
+        <!--Setting-->
+        <scene sceneID="MjP-zn-Gsi">
+            <objects>
+                <viewController storyboardIdentifier="SettingViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="T24-F6-IgH" customClass="SettingViewController" customModule="Tabbar_WebServices_Assingment" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LaH-zj-pVA">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Dark Mode" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="054-9y-irh">
+                                <rect key="frame" x="5" y="64" width="324" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="L6u-eT-TpH"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="ecs-CT-WkF">
+                                <rect key="frame" x="337" y="74" width="51" height="31"/>
+                                <connections>
+                                    <action selector="modeSwitch:" destination="T24-F6-IgH" eventType="valueChanged" id="Sxh-RK-2gp"/>
+                                </connections>
+                            </switch>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="2EU-dN-uZZ"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="054-9y-irh" firstAttribute="leading" secondItem="2EU-dN-uZZ" secondAttribute="leading" constant="5" id="2fy-he-PtC"/>
+                            <constraint firstItem="ecs-CT-WkF" firstAttribute="top" secondItem="2EU-dN-uZZ" secondAttribute="top" constant="15" id="CFr-zv-HeV"/>
+                            <constraint firstItem="ecs-CT-WkF" firstAttribute="leading" secondItem="054-9y-irh" secondAttribute="trailing" constant="8" id="JgM-Hz-jXC"/>
+                            <constraint firstItem="054-9y-irh" firstAttribute="top" secondItem="2EU-dN-uZZ" secondAttribute="top" constant="5" id="T5s-7T-c3Q"/>
+                            <constraint firstItem="2EU-dN-uZZ" firstAttribute="trailing" secondItem="ecs-CT-WkF" secondAttribute="trailing" constant="7" id="w3T-j9-uW3"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Setting" id="QQ5-JO-g1h">
+                        <imageReference key="image" image="gearshape" catalog="system" symbolScale="large"/>
+                        <imageReference key="selectedImage" image="gearshape.fill" catalog="system" symbolScale="large"/>
+                    </tabBarItem>
+                    <connections>
+                        <outlet property="modeChangeSwtch" destination="ecs-CT-WkF" id="zvZ-JE-mI4"/>
+                        <outlet property="modeLbl" destination="054-9y-irh" id="kZS-t0-Df5"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="6Wh-gl-iBj" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="365.64885496183206" y="876.76056338028172"/>
+        </scene>
+        <!--Home-->
+        <scene sceneID="r1v-Yi-ORo">
+            <objects>
+                <viewController storyboardIdentifier="HomeViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="zmY-Yr-vQ1" customClass="HomeViewController" customModule="Tabbar_WebServices_Assingment" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Uiy-23-lpa">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="appleMaps" translatesAutoresizingMaskIntoConstraints="NO" id="PBS-cz-5GE">
+                                <rect key="frame" x="16" y="290" width="361" height="230"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="dZ0-xA-we3"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="dZ0-xA-we3" firstAttribute="bottom" secondItem="PBS-cz-5GE" secondAttribute="bottom" constant="249" id="1Xn-Ry-rQi"/>
+                            <constraint firstItem="PBS-cz-5GE" firstAttribute="top" secondItem="dZ0-xA-we3" secondAttribute="top" constant="231" id="Ewl-rD-juz"/>
+                            <constraint firstItem="dZ0-xA-we3" firstAttribute="trailing" secondItem="PBS-cz-5GE" secondAttribute="trailing" constant="16" id="Jot-WN-Fkm"/>
+                            <constraint firstItem="PBS-cz-5GE" firstAttribute="leading" secondItem="dZ0-xA-we3" secondAttribute="leading" constant="16" id="Q5t-4A-uTa"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Home" id="kAv-5x-yT0">
+                        <imageReference key="image" image="house" catalog="system" symbolScale="large"/>
+                        <imageReference key="selectedImage" image="house.fill" catalog="system" symbolScale="large"/>
+                    </tabBarItem>
+                    <connections>
+                        <outlet property="mapsImageView" destination="PBS-cz-5GE" id="Z1L-W1-nUP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="LWX-Y9-e4w" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-445.03816793893128" y="876.76056338028172"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="bn2-7r-Hmx">
+            <objects>
+                <tabBarController id="oBZ-zd-jK1" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="z4K-73-zwD">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="zmY-Yr-vQ1" kind="relationship" relationship="viewControllers" id="XZ0-Yo-JjN"/>
+                        <segue destination="T24-F6-IgH" kind="relationship" relationship="viewControllers" id="O3Z-7S-O6U"/>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="viewControllers" id="Gnv-dZ-hU6"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="9v8-OZ-7NH" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="366" y="-38"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="appleMaps" width="1200" height="630"/>
+        <image name="gearshape" catalog="system" width="128" height="123"/>
+        <image name="gearshape.fill" catalog="system" width="128" height="123"/>
+        <image name="house" catalog="system" width="128" height="104"/>
+        <image name="house.fill" catalog="system" width="128" height="104"/>
+        <image name="person.crop.circle.dashed" catalog="system" width="128" height="123"/>
+        <image name="person.crop.circle.fill" catalog="system" width="128" height="123"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
